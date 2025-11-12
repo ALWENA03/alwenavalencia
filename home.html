@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="home.html" />
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inika&family=Inria+Sans&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="navbar">
+    <h1 id="logo">MY PORTFOLIO</h1>
+    <div class="menu-bar" id="menu-bar">☰</div>
+    <ul id="nav-links">
+      <li><a href="home.html">HOME</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="#">CONTACT US</a></li>
+    </ul>
+  </div>
+
+  <div class="grid-container">
+    <div class="image-section">
+      <img src="alwena.jpg" alt="Alwena Valencia" />
+    </div>
+
+    <div class="text-section">
+      <ul>
+        <li>HELLO! I'M ALWENA VALENCIA</li>
+        <li>BSINT - 3RD YEAR STUDENT</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    const menuBar = document.getElementById('menu-bar');
+    const navLinks = document.getElementById('nav-links');
+    menuBar.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
